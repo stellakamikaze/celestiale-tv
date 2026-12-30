@@ -1,0 +1,18 @@
+[
+ {
+  "label": "bazproject (movimento bolognese 2008: Reclaim the Streets, l'Onda contro la Gelmini, Crash, Notte Bianca)",
+  "kind": "yt-channel",
+  "ref": "@bazproject",
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "movimenti"
+ },
+ {
+  "label": "Radio Città del Capo (radio di movimento di Bologna, chiusa: interviste e cortei 2010-2019)",
+  "kind": "yt-channel",
+  "ref": "@radiocittadelcapo",
+  "tipo": "archivio orfano",
+  "criterio": "B",
+  "canale": "movimenti"
+ }
+]

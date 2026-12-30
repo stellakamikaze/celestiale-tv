@@ -1,0 +1,417 @@
+[
+ {
+  "label": "CSA Diskarika Foggia (occupazione ATAF 1988, Pantera 1990, Capodanno 1990, concerti Kina, Full Slap, Bandiera dell'Odio 1991)",
+  "kind": "yt-channel",
+  "ref": "@CSADISCARIKA",
+  "tipo": "collettivo",
+  "criterio": "AB",
+  "canale": "controcultura"
+ },
+ {
+  "label": "Centri sociali e occupazioni, riprese singole (Roma 1983-94, Udine 1990, Milano 1995, Pantera 1990, Torino, Parma e Salerno fino al 2015)",
+  "kind": "yt-videos",
+  "ref": [
+   "cyvRtYHhS4Q",
+   "dWrdTAqVKXQ",
+   "1hwg2zycK_Y",
+   "tZFHf1_bdNw",
+   "vxMjDxakO3s",
+   "_Az9OZpy3J4",
+   "iCWuHzYTVtw",
+   "mpjv_qtuJY8",
+   "MJiktO0lZ4o",
+   "hiNsmFvEF6k"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "controcultura"
+ },
+ {
+  "label": "IA: Antonio Caronia, cyberculture (RE:akt! e installAzione #0001 della RedAzione R(3)o Dada)",
+  "kind": "ia",
+  "ref": [
+   "REAktAntonioCaronia",
+   "antonio-caronia"
+  ],
+  "tipo": "collettivo",
+  "criterio": "A",
+  "canale": "controcultura"
+ },
+ {
+  "label": "Partito Pirata, canale pirateducational (trashware e hacklab, File Sharing Fest, LOA Acrobax, Ninux Day, copyleft e DRM, 2006-2012)",
+  "kind": "yt-channel",
+  "ref": "@pirateducational",
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "controcultura",
+  "must": "^(?!.*\\beng\\b).*(trashware|hacklab|acrobax|file sharing|ninux|copyleft|gnu il pinguino|drm|stop acta|reff|liquid feedback)"
+ },
+ {
+  "label": "Strano Network al CPA Firenze Sud: No copynight 1996 (riprese di ARTIchoc)",
+  "kind": "yt-videos",
+  "ref": [
+   "R5gsL38OBxo",
+   "IG-hdh1g3Pc"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "controcultura"
+ },
+ {
+  "label": "Hackmeeting italiani, riprese di partecipanti (Parma 2006, Pisa 2007 al TG3, Rho 2009, Roma 2010, Firenze 2011, 2020-2022)",
+  "kind": "yt-videos",
+  "ref": [
+   "-svBQPMMynk",
+   "f7Tm2V9MFk8",
+   "75OYe9GRIGw",
+   "NRgkosouOgE",
+   "RRqok9RTI64",
+   "8FoHPwwJUeU",
+   "JeyCGJIX-rA",
+   "kV0a9f-KJks",
+   "iDQZU5wXbic",
+   "M5ijdDUBayo",
+   "BkO1pv5v_g8",
+   "tshHJ9ddTTs"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "controcultura"
+ },
+ {
+  "label": "Freaknet Medialab e Asbesto, archivio personale (TG2 Dossier 2000, hack 1997-98, Linux Day 2004, Tavoli di Studio Azzurro restaurato)",
+  "kind": "yt-videos",
+  "ref": [
+   "HDmshZdy13I",
+   "5ggeC3ZKPnk",
+   "LCzqTcIztjA",
+   "yhk8FWPxgNY",
+   "V640buJSzts"
+  ],
+  "tipo": "archivista",
+  "criterio": "AB",
+  "canale": "controcultura"
+ },
+ {
+  "label": "Metro Olografix e L'hacker e il magistrato (Pescara 1996, Perens a Milano 2001, MOCA 2008-2016 al TG3 Abruzzo, ventennale a Buongiorno Regione)",
+  "kind": "yt-videos",
+  "ref": [
+   "NkY3bgq5L2Y",
+   "8rwjjbze7ZY",
+   "-YKNofqK-dE",
+   "0jTb4ML_GI8",
+   "JpPGnIYqE3g",
+   "Xspjk0V3GMk",
+   "XSU8-IYocJ0"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "controcultura"
+ },
+ {
+  "label": "Cuore in rete e in TV, archivio di Roberto Grassilli (la BBS di Cuore, Clarence.com a Neapolis, la redazione a Omnibus e a Milano Italia, 1991-1996)",
+  "kind": "yt-videos",
+  "ref": [
+   "_FgnJ6pUvPk",
+   "S6EPAh_kG6Q",
+   "RaGWoWr5wAA",
+   "l2CU0pT86pA",
+   "b6ir53RUMz4",
+   "ZWLqWd6_Tv8",
+   "uBRZEmBFrfM"
+  ],
+  "tipo": "autore",
+  "criterio": "AB",
+  "canale": "controcultura"
+ },
+ {
+  "label": "Luther Blissett e 0100101110101101.org, caricamenti di terzi (Radio K Centrale 1995-96, NikeGround, Odyssey 2009)",
+  "kind": "yt-videos",
+  "ref": [
+   "FmKSU7GIv2w",
+   "-oV1SjSUlo8",
+   "sxH1lWK58jQ"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "controcultura"
+ },
+ {
+  "label": "IA: mediattivismo e cultura hacker, item singoli (Indymedia G8, Detour a Genova, Freaknet, Autistici/Inventati, Calamari, Void, Torchiera, 2001-2017)",
+  "kind": "ia",
+  "ref": [
+   "Freaknet",
+   "20170717PresentazioneLibroAutisticiBussolenoHackmeeting",
+   "IntervistaAMarcoCalamari",
+   "Il_mediattivismo_in_Italia_-_Intervista_a_Void",
+   "indymedia-g-8-genova-luglio-2001",
+   "Detour-LaCanagliaAGenova",
+   "AutocostruireLaCascina",
+   "AperitivoSenzacqua-Cdz8",
+   "CupolaGeodetica",
+   "IcarosNotDead",
+   "Globalproject-BOLOGNAPRIMOMARZO766"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "controcultura"
+ },
+ {
+  "label": "IA: Saperi Proibiti 3, Téchne (convegno autogestito: Ippolita, Philopat, Marco Mancuso, Studio Calibro, 2018)",
+  "kind": "ia-query",
+  "ref": "uploader:INDIRIZZO-TOLTO AND mediatype:movies",
+  "tipo": "collettivo",
+  "criterio": "AB",
+  "canale": "controcultura"
+ },
+ {
+  "label": "CTV Telestreet Brescia (Magazzino 47, feste di Radio Onda d'Urto, cortei, 2015-2024)",
+  "kind": "yt-channel",
+  "ref": "@CTVTelestreet",
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "controcultura",
+  "must": "(?i)^(?!.*spot)"
+ },
+ {
+  "label": "Telecitofono Telestreet Reggio Emilia (interviste alle telestreet, Disco Volante, Scuola di Etica e Politica Giacomo Ulivi, 2003-2009)",
+  "kind": "yt-channel",
+  "ref": "@telecitofonotelestreetregg1683",
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "controcultura"
+ },
+ {
+  "label": "Meeting nazionale delle telestreet a Cesena (OrfeoTV, Tele Torre 19, Giovanni Paolo TV, ripresa di Iriense TV, 2008)",
+  "kind": "yt-videos",
+  "ref": [
+   "ptTyVzUsFIs",
+   "REIKd8Tp9yc",
+   "FnmboD9MtgE",
+   "nspSl8vFihk",
+   "srGBQmuWLKs",
+   "HKw8JFJm5-4",
+   "JnDTz6r9yL0",
+   "1qp-Zd2kHcU",
+   "NxeRq1NYF68",
+   "7zKCsXwhbyc",
+   "Hy6I125RZ5o",
+   "Isg1sY3TKMU"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "controcultura"
+ },
+ {
+  "label": "Telestreet, video singoli (OrfeoTV, CTV Brescia, Disco Volante, Media Center Bo)",
+  "kind": "yt-videos",
+  "ref": [
+   "WZksamkJwzo",
+   "Uy1lXBq-zEk",
+   "bewQQCEsarA",
+   "6IrL8EeMYMY",
+   "c_Tn913VyzQ",
+   "s_etmCAWhVc",
+   "S0I-XdaT1yU",
+   "jPejLOhm03I",
+   "rsU4hzMCAoc",
+   "xdOKpqhWcgY",
+   "4loLG8uJEjw",
+   "6su3vPfyhY4"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "controcultura"
+ },
+ {
+  "label": "TeleAut (telestreet di Roma: TgAut, interviste sulla televisione, Ultima trasmissione, 2002-2008)",
+  "kind": "yt-channel",
+  "ref": "@teleaut",
+  "tipo": "collettivo",
+  "criterio": "AB",
+  "canale": "controcultura",
+  "must": "(?i)^(?!.*(ⒶXXI|ANARQU|ANARCHY|DOCUMENTA|jóvenes|ENERGÚMENO|TROTSKY|Querido Fidel|Elecciones|NUESTRA TIERRA|Sepultura|TRAILER|social right|Partigiani a Kabul))"
+ },
+ {
+  "label": "Mezza Canaja (Senigallia: CSOA Mezza Canaja, spazio Arvultùra, Precari United, occupazioni studentesche, 2009-2013)",
+  "kind": "yt-channel",
+  "ref": "@mezzacanaja",
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "controcultura"
+ },
+ {
+  "label": "IA: CSOA Gabrio Torino (concerti 2013-2015, compleanni dell'occupazione 2022-2023)",
+  "kind": "ia",
+  "ref": [
+   "fuck-the-police",
+   "africa-unite-rasta-soul-lega-la-lega-live-csoa-gabrio",
+   "talco-bella-ciao-live-csoa-gabrio",
+   "new-york-ska-jazz-ensemble-haitian-fight-song-volare-live-csoa-gabrio",
+   "signal-2023-10-19-12-56-40-996",
+   "28-anni-gabrio",
+   "mr.-t-bone-bella-ciao"
+  ],
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "controcultura"
+ },
+ {
+  "label": "Macao Meravigliao (Torre Galfa, ex Macello, Milano 2012-2014)",
+  "kind": "yt-channel",
+  "ref": "@wmacao",
+  "tipo": "collettivo",
+  "criterio": "AB",
+  "canale": "controcultura"
+ },
+ {
+  "label": "Ctv Telestreet Brescia, dirette (Festa di Radio Onda d'Urto 2018-2019, agosto con la radio 2021, Piazza di Maggio, No Tav, Zerocalcare, dibattiti, 2018-2022)",
+  "kind": "yt-videos",
+  "ref": [
+   "PWJMZFaAI-c",
+   "BduBmTIZsDA",
+   "qH-R7onMiiA",
+   "nQbFhtA-_Pc",
+   "l6M7WGjTWU4",
+   "ZOQYG1l4i_8",
+   "JpgkE5x8voc",
+   "9GU3xhv47Us",
+   "nOepGGt5bSg",
+   "LiZIyyNAUAY",
+   "ypaDn0gx8ZM",
+   "JnwnOGmakuw",
+   "54XrrnqZq-k",
+   "KnnkvHB8mHk",
+   "MZVOzJ8sqDg",
+   "8xwTpRzmRZc",
+   "8KPH6UCdW9s",
+   "c5Ys3diXA5Y",
+   "N1hpJbXyYHo",
+   "oI6_nmNxp5w",
+   "GJ9-JguRDyc",
+   "JDiW4-kpwbY",
+   "uIM_pDWKob4",
+   "Xm623FKhsRE",
+   "qt5I1Xf1UKw",
+   "LizWgoQ8ic0",
+   "vRtPNrmGvPM",
+   "pdx0zrpJqus",
+   "yObjy80-nRw",
+   "fJ4g8_ySzPc",
+   "Fu3HXnfNaOs",
+   "6CbK4ZunSGM",
+   "zMbOZzndUes",
+   "0rWfoiyftKM",
+   "u4PtRbRCrG0",
+   "vrFlUvzC8DI",
+   "sx5jYeXUh3Y",
+   "9zjN6vKWA-E",
+   "Gt0iQXJE9Vg",
+   "qVIFM-6sI7Q",
+   "a820ou1lBEY",
+   "2xah8SMTymE",
+   "SFtKl_a_EwM",
+   "lcPMtcXRD-s",
+   "apJdNat5QdU",
+   "WZS_j4EXBvU",
+   "OgXhSELM_HI",
+   "RuiPkxf-Hdg",
+   "paUYqiL9oTk",
+   "DxD0KyiIw4Q",
+   "wh7SGqJv9QM",
+   "xsb5xUbfD6g",
+   "cSUHoEleS8w",
+   "z5VFBPDB52g"
+  ],
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "controcultura"
+ },
+ {
+  "label": "Ex Asilo Filangieri, l'Asilo (Napoli, bene comune dal 2012: occupazione, Uninomade, Geografie del suono, 2012-2021)",
+  "kind": "yt-channel",
+  "ref": "@ExAsiloFilangieri",
+  "tipo": "collettivo",
+  "criterio": "AB",
+  "canale": "controcultura"
+ },
+ {
+  "label": "Angelo Mai Altrove Occupato (concerti integrali e mobilitazione, Roma 2012-2017), terzi",
+  "kind": "yt-videos",
+  "ref": [
+   "0dAIKOnxIUY",
+   "kQuXU4pYvEc",
+   "uhcFuUi78zU",
+   "CPMg8uBcUEE",
+   "ovbGBGo6weE",
+   "NxfKSnx0cvk",
+   "JIZV9XiXyko",
+   "QyJlal77GD0",
+   "gXIBZy-kI68",
+   "kPRaE98MHiM",
+   "uWFYD4O2efg",
+   "jxJPlIloMt4"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "controcultura"
+ },
+ {
+  "label": "IA: XM24, Bologna (2007-2020: sgombero 2019, ex Caserma Sani, Elio Germano, cortei, Hacklabbo e Ciclofficina)",
+  "kind": "ia",
+  "ref": [
+   "eliogermano_xm24",
+   "xm24overturenellospazio",
+   "excasermasani-overture",
+   "video_2019-08-06_06-15-41",
+   "teatro_201908",
+   "CampiapertiStoria",
+   "giulamaschera",
+   "aggiornamento_post_29giugno",
+   "aggiornamento-09.04.25",
+   "umarell_vs_xm24",
+   "giusenza",
+   "30giugno2018XM24",
+   "18.06.30FuoriDaXMFestBackstage",
+   "TrilogiaDiBologninaTown",
+   "scioperoaffitto_rentstrike_20200402",
+   "vid20190626wa0013",
+   "HOP_v3_XM24",
+   "ruggine-XM24",
+   "Speculazione_Tossica_XM24",
+   "YueDjVjGuitar_XM24Bologna",
+   "Convivio_AudioResistance_incontra_OndeBastarde",
+   "the.neverending.story202"
+  ],
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "controcultura"
+ },
+ {
+  "label": "IA: Zeroincondotta (Zic.it), video dal basso a Bologna (cortei, No Tav, sgomberi, 2009-2023)",
+  "kind": "ia-query",
+  "ref": "uploader:INDIRIZZO-TOLTO AND mediatype:movies",
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "controcultura"
+ },
+ {
+  "label": "IA: Crossing TV, web TV delle seconde generazioni (Bologna, 2008-2014)",
+  "kind": "ia-query",
+  "ref": "uploader:INDIRIZZO-TOLTO",
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "controcultura"
+ },
+ {
+  "label": "IA: Paisà e Fratelli di TAV (documentari di Teleimmagini, Candida TV e Insu^tv, 2009-2011)",
+  "kind": "ia",
+  "ref": [
+   "3Paisa",
+   "FratelliDiTav-effettiCollateraliDelTrenoAdAltaVelocit"
+  ],
+  "tipo": "autore",
+  "criterio": "AB",
+  "canale": "controcultura"
+ }
+]

@@ -1,0 +1,17 @@
+node_modules
+dist
+.wrangler/
+catalog/cache/
+catalog/prova/
+catalog/candidati.json
+catalog/schede/lotti/
+__pycache__/
+*.local
+.DS_Store
+# credenziali: mai in git
+*.ini
+.env*
+.dev.vars
+secrets/
+
+/schermate/

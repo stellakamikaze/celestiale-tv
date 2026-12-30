@@ -1,0 +1,14 @@
+[
+ {"label": "Segnali di Fumo (Videomusic 1994-96), band italiane", "kind": "yt-videos", "ref": ["3rk_b9-Z0n8", "oNzfxDSIYKk", "_l0syrLbCY8", "AQpqYr4ddeM", "qnNjTzTfeVs", "GyCiic6AZ1Y", "jH8bEW6N9L4", "s3SEIz8oeu8", "eJTm_Y7iL2g", "sJnvSnS0tGI", "1yOISPKJECg", "uNdVcjvcS10", "8AcnHBoO_j0"], "tipo": "terzi", "criterio": "A"},
+ {"label": "Segnali di Fumo, playlist VIDEOMUSICfansite (Rats, Kè, Niù Tennici, Politburo, Mumble Rumble)", "kind": "yt-playlist", "ref": "PLFC950435AFB8F6C9", "tipo": "terzi", "criterio": "A"},
+ {"label": "Acoustica (Videomusic 1994), C.S.I. unplugged, terzi", "kind": "yt-videos", "ref": ["VtRl9xln3u0", "nECLM2lzVos"], "tipo": "terzi", "criterio": "A"},
+ {"label": "Videomusic: interviste e storia (VJ Griffiths e Hutton, Diaframma, Videomusic Story)", "kind": "yt-videos", "ref": ["ar7VE2JlJ_8", "4LEa423T5P8", "lKROKfMd9xM"], "tipo": "terzi", "criterio": "A"},
+ {"label": "Sangue Misto 1994: Match Music «Rappresenta» e live al lago Ampollino", "kind": "yt-videos", "ref": ["21spoSWQ3Bw", "xabb0RrnUIA"], "tipo": "terzi", "criterio": "A"},
+ {"label": "Documentari hip hop italiano, playlist (Militant Rap 1994, Danno e Ice One 1997, Semiautomatico 1999)", "kind": "yt-playlist", "ref": "PLjxmJd7yIsNC_I7xswLClZLcZgg3FVnuv", "tipo": "terzi", "criterio": "B"},
+ {"label": "Posse e rap anni '90 in TV (Metropolis)", "kind": "yt-videos", "ref": ["YZ4oOFJfyGA"], "tipo": "terzi", "criterio": "B"},
+ {"label": "Hacker Art BBS e Tozzi, video singoli (Ex Emerson 1993, BBS 1990)", "kind": "yt-videos", "ref": ["TpaXdSp6ctY", "Ilwzp-_296M", "UBrRkazTQFM"], "tipo": "misto", "criterio": "B"},
+ {"label": "IA: Decoder Cyberpunk Videozine 2 (1994)", "kind": "ia", "ref": ["decoder-cyberpunk-videozine-2_202512"], "tipo": "terzi", "criterio": "A"},
+ {"label": "IA: Psicofredy, Afasia (1995, Luther Blissett)", "kind": "ia", "ref": ["psicofredy-afasia"], "tipo": "ufficiale", "criterio": "A"},
+ {"label": "IA: Mariano Equizzi, cyberpunk siciliano 1992-2002 (Syrena, Agentz, Ballardiana)", "kind": "ia", "ref": ["CYBERPUNK-WEIRD", "syrena-1992-97-subtitled"], "tipo": "ufficiale", "criterio": "A"},
+ {"label": "IA: Clara & The Black Cars da Videomusic (1990)", "kind": "ia", "ref": ["youtube-XRiHIvo2IzI", "youtube-wzm8QXEH-iI"], "tipo": "terzi", "criterio": "A"}
+]

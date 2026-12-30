@@ -1,0 +1,74 @@
+[
+ {
+  "label": "Circolo Gianni Bosio (canto sociale e feste rituali abruzzesi: Sara Modigliani, Alessio Lega, Albero della Libertà, farchie di Fara Filiorum Petri, 2020-2024)",
+  "kind": "yt-channel",
+  "ref": "@circologiannibosio8116",
+  "tipo": "collettivo",
+  "criterio": "A",
+  "canale": "nuovo:canto-sociale",
+  "must": "^(?!.*Festival delle Culture Popolari)"
+ },
+ {
+  "label": "Folkstudio di Roma, caricamenti di Coryntus Slade (Guccini, Marini, Pietrangeli, Matteo Salvatore, Profazio, jazz con Schiano, anni '60-'70)",
+  "kind": "yt-videos",
+  "ref": [
+   "EsPdyxVwiZE",
+   "zmdKDf5tjjI",
+   "Ua6aFj6KLSc",
+   "vPKHT5BpVAI",
+   "J62xQnpAbcg",
+   "olsZxfHhGTU",
+   "AzwJtoFLPD8",
+   "Iv6Gq5PTqyg",
+   "4aQDDflEfGc",
+   "BXOqFD9Szwk",
+   "SsYZFZNCeRo",
+   "wIXrg68rJbc",
+   "HsoAhVUXeNw",
+   "JZU3v2GQVEw",
+   "u4khR2Yap7w",
+   "K-a_5IQBLMM",
+   "Lq7QUaBey-o"
+  ],
+  "tipo": "terzi",
+  "criterio": "A",
+  "canale": "nuovo:canto-sociale"
+ },
+ {
+  "label": "Canzone politica e folk revival, caricamenti di terzi (film su Ivan Della Mea 2008, Le vie del canto di Renato Morelli, Canzoniere Vicentino 1995, Carnascialia 1979, Canzoniere del Lazio, Nuovo Canzoniere Italiano al Valle Occupato 2012)",
+  "kind": "yt-videos",
+  "ref": [
+   "daOXN-fc03Y",
+   "ZNcwgkZR9R0",
+   "BiRy5b3c4ks",
+   "2f5vzJdl8ZY",
+   "FSEd4_PwG1w",
+   "t7RMpZDRy3Q",
+   "3uGlVpuYDEQ",
+   "ichTCMBwl84",
+   "ETBvrAK6-FM"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "nuovo:canto-sociale"
+ },
+ {
+  "label": "IA: Il Cantastorie (sagre dei cantastorie, Bermani, Trincale, Lega di Cultura di Piadena, canto sociale, 1991-2026)",
+  "kind": "ia-query",
+  "ref": "uploader:INDIRIZZO-TOLTO AND mediatype:movies",
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "nuovo:canto-sociale"
+ },
+ {
+  "label": "IA: Istituto Ernesto de Martino (Bella Ciao 1965, ripresa amatoriale in 8 mm dello spettacolo del Nuovo Canzoniere Italiano, e L'albero della libertà 2020)",
+  "kind": "ia",
+  "ref": [
+   "BellaCiaoRedux",
+   "albero-della-liberta-montesicuro-armata-della-terra-la-leggera"
+  ],
+  "tipo": "istituzione",
+  "criterio": "A",
+  "canale": "nuovo:canto-sociale"
+ }
+]

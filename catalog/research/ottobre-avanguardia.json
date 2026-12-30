@@ -1,0 +1,262 @@
+[
+ {
+  "label": "Lina Mangiacapre e Le Nemesiache (film femministi in versione tagliata, Napoli, anni '70-'80)",
+  "kind": "yt-channel",
+  "ref": "@teresamangiacapra1362",
+  "tipo": "archivista",
+  "criterio": "A",
+  "canale": "avanguardia"
+ },
+ {
+  "label": "IA: Gianfranco Brebbia e Piero Bargellini (film underground, 1968-73)",
+  "kind": "ia",
+  "ref": [
+   "gianfranco-brebbia-collection",
+   "piero_bargellini"
+  ],
+  "tipo": "terzi",
+  "criterio": "A",
+  "canale": "avanguardia"
+ },
+ {
+  "label": "Gianfranco Brebbia, canale di famiglia (film 1968-72 e documentario 'Filmavo da indipendente')",
+  "kind": "yt-videos",
+  "ref": [
+   "hFYoVydKl_8",
+   "U27favuVHI4",
+   "zH-XUYx0osM",
+   "v24C4mYJz0I"
+  ],
+  "tipo": "autore",
+  "criterio": "A",
+  "canale": "avanguardia"
+ },
+ {
+  "label": "Schegge di utopia, altri episodi (Leonardi, Lajolo e Lombardi, Bargellini, Bacigalupo; Brunatto, Rai 3 2005)",
+  "kind": "yt-videos",
+  "ref": [
+   "cMhO8H-b5I0",
+   "ObIXg0n2y6A",
+   "zpbsCIjEcOk",
+   "31kmnNSBu38"
+  ],
+  "tipo": "terzi",
+  "criterio": "A",
+  "canale": "avanguardia"
+ },
+ {
+  "label": "Gianni Toti, videopoemi e documenti da caricamenti di terzi (SqueeZangeZaum, Túpac Amauta, 1988-2007)",
+  "kind": "yt-videos",
+  "ref": [
+   "G5vIQjfb67c",
+   "wuhK-NDbMxQ",
+   "G4sWEJUCBNA",
+   "x3FdM_ZF-jA",
+   "DtQWzLg3FA0",
+   "PXFlN2J2vIc",
+   "79Rh7xKlh6o",
+   "3yTGDeRnzPs",
+   "CS6lFIpDX8U",
+   "wtmWz_XPYcs",
+   "IRz71YuvyQc",
+   "fYUzch6uMBM",
+   "UEs34dfgIxE",
+   "P_i6rgoCUSo"
+  ],
+  "tipo": "terzi",
+  "criterio": "A",
+  "canale": "avanguardia"
+ },
+ {
+  "label": "La Casa Totiana (estratti di videopoemi di Gianni Toti, Per una videopoesia, Acà nada)",
+  "kind": "yt-channel",
+  "ref": "@casatotiana",
+  "tipo": "archivista",
+  "criterio": "A",
+  "canale": "avanguardia"
+ },
+ {
+  "label": "Michele Sambin e i videotape del Cavallino (Il tempo consuma 1978, Anche le mani invecchiano 1979, Laguna 1971 all'Ateneo Veneto, intervista 2005)",
+  "kind": "yt-videos",
+  "ref": [
+   "7ZpbyNpE0Bg",
+   "Fgr2-K75Cfs",
+   "8kMxnfeGCgc",
+   "D4tXH65xqZs"
+  ],
+  "tipo": "autore",
+  "criterio": "A",
+  "canale": "avanguardia"
+ },
+ {
+  "label": "Sbsae Lazio: incontri con Luca Maria Patella e Donatella Landi (in 8 e 7 parti)",
+  "kind": "yt-videos",
+  "ref": [
+   "XCo2VighKzU",
+   "ZrU3VW-wUtE",
+   "uIxOIuTxk0k",
+   "81SNmLI-5Hs",
+   "bZ-betMI5us",
+   "FIah_iFu500",
+   "zW-N6UAMhAk",
+   "0bsgfkGJS-Q",
+   "RkIXKr6UkQ8",
+   "SOf2PDsnq1Y",
+   "7Zx6vziUbqs",
+   "V_crx7iyRQ8",
+   "wk4Olg3pQdQ",
+   "RztN6l28xvs",
+   "Peb4iWrnbJg"
+  ],
+  "tipo": "istituzione",
+  "criterio": "A",
+  "canale": "avanguardia"
+ },
+ {
+  "label": "Diari di Cineclub (festival FEDIC di Montecatini 1953-1999, Giglio d'oro 2003, seminari di Perpignani e Gatti)",
+  "kind": "yt-channel",
+  "ref": "@DiaridiCineclub-yg7co",
+  "tipo": "archivista",
+  "criterio": "AB",
+  "canale": "avanguardia",
+  "must": "^(?!.*(spot|visioni e passioni|maselli|visconti|renoir|strabioli)).*(montecatini|fedic|giglio d.oro|pontecorvo|perpignani|gatti)"
+ },
+ {
+  "label": "IA: Italian Tapes Archive (cassette underground italiane: industrial, noise, punk, metal, 1970-2004)",
+  "kind": "ia",
+  "ref": [
+   "italian-tapes-archive_202309"
+  ],
+  "tipo": "archivista",
+  "criterio": "A",
+  "canale": "avanguardia",
+  "must": "^(?!.*\\((?:200[5-9]|20[1-2]\\d)\\))"
+ },
+ {
+  "label": "IA: Sergio Maltagliati, visual music e computer art a Firenze (Pietro Grossi e HomeArt, netOper@ 1997-2002, John Cage a Perugia 1992, 1984-2011)",
+  "kind": "ia-query",
+  "ref": "uploader:INDIRIZZO-TOLTO AND mediatype:movies AND date:[1980-01-01 TO 2011-12-31] AND NOT identifier:pietro-grossi-at-maltagliati-exhibition-il-gabbiano-la-spezia-1997",
+  "tipo": "autore",
+  "criterio": "A",
+  "canale": "avanguardia"
+ },
+ {
+  "label": "Invideo, mostra internazionale di video e cinema oltre (Milano, interviste ad autori 2011-2013 e 2018, omaggio a Paolo Rosa)",
+  "kind": "yt-channel",
+  "ref": "@invideofestival",
+  "tipo": "ufficiale",
+  "criterio": "A",
+  "canale": "avanguardia",
+  "must": "invideo|paolo rosa"
+ },
+ {
+  "label": "Guido Segni, canale dell'artista (net art: Seppukoo, intervista a Vittore Baroni sul Luther Blissett Project, Trax da MAI L'ART, Lamento Elettronico)",
+  "kind": "yt-channel",
+  "ref": "@guidosegni",
+  "tipo": "autore",
+  "criterio": "A",
+  "canale": "avanguardia",
+  "must": "^(?!.*\\(old\\)).*"
+ },
+ {
+  "label": "Digicult (Vimeo: Otolab, Mylicon/En a Netmage, Exploding Cave, 2008-2012)",
+  "kind": "vimeo-user",
+  "ref": "digicult",
+  "tipo": "curato",
+  "criterio": "A",
+  "canale": "avanguardia",
+  "must": "(?i)(Exploding Cave|Otolab|Mylicon|Netmage)"
+ },
+ {
+  "label": "Talos Festival storico (Ruvo di Puglia 1993-2000: Italian Instabile Orchestra, Gaslini, Cecil Taylor, Minafra e La Banda)",
+  "kind": "yt-channel",
+  "ref": "@TalosFestival",
+  "tipo": "archivista",
+  "criterio": "A",
+  "canale": "avanguardia",
+  "must": "(?i)(199\\d|2000|Instabile|Intabile|Gaslini|Taylor)"
+ },
+ {
+  "label": "Jazz e improvvisazione in Italia, caricamenti di terzi (Schiano, Mengelberg e Bennink a Napoli 1979, Umbria Jazz 1974, Italian Instabile Orchestra 1992-2012)",
+  "kind": "yt-videos",
+  "ref": [
+   "xcbMlkztb_g",
+   "dWWhLhSrBB8",
+   "tiX8ZM7V6wk",
+   "D5dCB1xA3VQ",
+   "rKQfyNAgpMU",
+   "65O7JYFipqk",
+   "4lIlCzxotnQ"
+  ],
+  "tipo": "terzi",
+  "criterio": "A",
+  "canale": "avanguardia"
+ },
+ {
+  "label": "Mario Schiano e l'improvvisazione radicale, archivio 2300skidoo1 (Gruppo Romano Free Jazz, Controindicazioni, Schiaffini, Mengelberg e Colombo, 1985-93)",
+  "kind": "yt-videos",
+  "ref": [
+   "t0ZpW-hYBss",
+   "K8dNUeQ20Qg",
+   "36uBx5H7ptQ",
+   "lsVhEcT_jYE",
+   "sBPXAwUqx5E",
+   "CGllAUnBdfI",
+   "FkEOAoE1NLw",
+   "ZJNYmh6ruHg",
+   "GJwZCsav_UM",
+   "DINpJhGAFm8"
+  ],
+  "tipo": "archivista",
+  "criterio": "A",
+  "canale": "avanguardia"
+ },
+ {
+  "label": "Post-industriale e noise: Sigillum S, OvO e Tiresia al Cox18 e nei club milanesi, International Noise Conference a Bologna (2016-2024)",
+  "kind": "yt-videos",
+  "ref": [
+   "n5A1yIiEuCY",
+   "O4Og50v651U",
+   "UNP2-Qh1AIQ",
+   "eD0F9l6qSxk",
+   "yKCod0U-EaY",
+   "cq1Dbjyoi2A",
+   "TxNLJyDaQ24",
+   "X3wxp4hQH2Q",
+   "EIhsdFmqKSw",
+   "7VGKjRfNS74"
+  ],
+  "tipo": "terzi",
+  "criterio": "A",
+  "canale": "avanguardia"
+ },
+ {
+  "label": "Poesia sonora e performance, terzi (Minarelli, Lora Totino, Chiari, Tomaso Binga, Rossella Or 1983)",
+  "kind": "yt-videos",
+  "ref": [
+   "vqLdueIMGlM",
+   "M3wqIM_ZR-M",
+   "GhGGFYqOGN8",
+   "aZ6U8Sk1aJc",
+   "VVQ-cdOXp2g"
+  ],
+  "tipo": "terzi",
+  "criterio": "A",
+  "canale": "avanguardia"
+ },
+ {
+  "label": "Le Nemesiache (il film «Didone non è morta» e incontri su Lina Mangiacapre, 2014-2017)",
+  "kind": "yt-videos",
+  "ref": [
+   "D0HbBd3rTeY",
+   "A5hPKbMP78M",
+   "BRSH5OInXqg",
+   "CeNnShwEfDE",
+   "uawkTDXffDQ",
+   "ygaTs-O7tEc"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "avanguardia"
+ }
+]

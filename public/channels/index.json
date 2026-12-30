@@ -1,0 +1,62 @@
+[
+ {
+  "id": "controcultura",
+  "name": "Controcultura",
+  "count": 431,
+  "hours": 156.7
+ },
+ {
+  "id": "avanguardia",
+  "name": "Avanguardia",
+  "count": 1194,
+  "hours": 400.8
+ },
+ {
+  "id": "teatro",
+  "name": "Teatro",
+  "count": 284,
+  "hours": 211.9
+ },
+ {
+  "id": "movimenti",
+  "name": "Movimenti",
+  "count": 1184,
+  "hours": 372.0
+ },
+ {
+  "id": "posse-punk",
+  "name": "Posse e punk",
+  "count": 789,
+  "hours": 188.1
+ },
+ {
+  "id": "tv-registrata",
+  "name": "TV registrata",
+  "count": 1328,
+  "hours": 240.9
+ },
+ {
+  "id": "elettronica",
+  "name": "Elettronica",
+  "count": 178,
+  "hours": 51.9
+ },
+ {
+  "id": "notte",
+  "name": "Notte",
+  "count": 358,
+  "hours": 277.4
+ },
+ {
+  "id": "hip-hop",
+  "name": "Hip hop",
+  "count": 199,
+  "hours": 47.6
+ },
+ {
+  "id": "canto-sociale",
+  "name": "Canto sociale",
+  "count": 211,
+  "hours": 101.2
+ }
+]

@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+# Il codice pubblico di una raccolta video su archive.org (G8 di Roma, 2009): non è una credenziale.
+[[allowlists]]
+paths = ['''catalog/research/ottobre-movimenti\.json''']

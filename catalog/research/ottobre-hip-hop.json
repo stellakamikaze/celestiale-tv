@@ -1,0 +1,151 @@
+[
+ {
+  "label": "Savethecomics, CSA Arcadia di Schio (Otierre live a Valdastico 1992, Kaos e DJ Trix, Assalti Frontali, Colle der Fomento, Essenza Ribelle Crew, 1992 e 2009-2013)",
+  "kind": "yt-channel",
+  "ref": "@Savethecomics",
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "nuovo:hip-hop",
+  "must": "otierre|kaos|assalti|colle der|essenza|arcadia|karma|ramboso"
+ },
+ {
+  "label": "Otierre dal vivo, caricamenti di terzi (Tradate 1992, Sonic 1997, intervista e live con La Pina e CNN 1997)",
+  "kind": "yt-videos",
+  "ref": [
+   "lUUQJZbObgQ",
+   "fb6Bir_AtLA",
+   "QRm6iPpTRR8"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "nuovo:hip-hop"
+ },
+ {
+  "label": "Mentos Hip Hop Village 1997, riprese di privati (Kaos e Neffa, Neffa e i Messaggeri della Dopa, OTR e La Pina, Alien Army, Colle der Fomento)",
+  "kind": "yt-videos",
+  "ref": [
+   "KxKDnt421HA",
+   "GnaxTvkZC4g",
+   "WGULsHpb9Xg"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "nuovo:hip-hop"
+ },
+ {
+  "label": "Joe Cassano dal vivo e in video, archivio Rotu Dopa 99 (tre live inediti anni '90, tributo e documentario del 2019)",
+  "kind": "yt-videos",
+  "ref": [
+   "oRPX4UiJM8E",
+   "yJkTv6CqYu0",
+   "gaK9MdhSITE",
+   "CJKrc16VINM",
+   "uw8zUcNKvbE"
+  ],
+  "tipo": "archivista",
+  "criterio": "AB",
+  "canale": "nuovo:hip-hop"
+ },
+ {
+  "label": "AnkofunkTV1 (VHS di jam, breaking e rap in TV, 1984-1996)",
+  "kind": "yt-channel",
+  "ref": "@AnkofunkTV1",
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "nuovo:hip-hop",
+  "must": "^(?!.*(disney|giappone|japan|public enemy|cash money|speciale .?graffiti|run.?d\\.?m\\.?c|strade di citt|hello jonny|quartieri|ricerca dell.arca|disco per l.estate|comitato))"
+ },
+ {
+  "label": "Cecco BboyFastFeet (VHS integrali di jam e contest di breaking, 1989 e 1997-1999)",
+  "kind": "yt-channel",
+  "ref": "@FastFeetNaturalForce",
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "nuovo:hip-hop",
+  "must": "^(zulu party|199[789] )(?!.*(monaco|zurigo|erding|rote fabrik|ausstellung))"
+ },
+ {
+  "label": "IHHHC (rap italiano anni '90: speciali di Radio Deejay, MTV, Videomusic, live agli esordi)",
+  "kind": "yt-channel",
+  "ref": "@IHHHCfra",
+  "tipo": "archivista",
+  "criterio": "AB",
+  "canale": "nuovo:hip-hop",
+  "must": "^(?!.*(jovanotti|truceklan|outro)).*(\\^19[89]\\d|radio deejay|crash kid)"
+ },
+ {
+  "label": "B-boy Led, Luca Miniati (breaking ed electric boogie a Firenze e in TV, 1984-1993)",
+  "kind": "yt-videos",
+  "ref": [
+   "RYstM8Pk6Ks",
+   "5LXUvg_OyRw",
+   "Gqp1pX6tGDI",
+   "Gkh5oZ-_BV8",
+   "8ITqmaLsw4k",
+   "oWbgTONuFIs",
+   "4J4V6J5pW00",
+   "bADvi7RtDow",
+   "g2dSBHXG3xI",
+   "_siPnehlzA8",
+   "o44ITG2QPt8",
+   "qUNA90mYgB0",
+   "DB1LCM9yxMA",
+   "d7GzKqnIoa8",
+   "MoHIXfQU6ms",
+   "bcKWVZ6pc6A"
+  ],
+  "tipo": "autore",
+  "criterio": "B",
+  "canale": "nuovo:hip-hop"
+ },
+ {
+  "label": "quattro elementi (rap e breaking italiano 1992-1998, rarità)",
+  "kind": "yt-videos",
+  "ref": [
+   "jluEXRX7lwY",
+   "RxJdgy_a3_4",
+   "i_2IOzrHXtA",
+   "lNDMJqA1e84",
+   "ON1GZU1rEAI",
+   "CNf4I3P4fEM",
+   "bjhHKItCxt4",
+   "dTj9fKhj3WA"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "nuovo:hip-hop"
+ },
+ {
+  "label": "Comitato e Next One ad Avanzi, finali italiane ITF 2000 (Gruff, Alien Army)",
+  "kind": "yt-videos",
+  "ref": [
+   "7wAeQbUtnzA",
+   "JlcB5SXvHxY",
+   "3yMbcz_7IAo",
+   "ZxJUIbRgl0E"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "nuovo:hip-hop"
+ },
+ {
+  "label": "The Trix Show (DJ Trix racconta le origini dell'hip hop a Bologna, 2018)",
+  "kind": "yt-channel",
+  "ref": "@djtrix4850",
+  "tipo": "autore",
+  "criterio": "A",
+  "canale": "nuovo:hip-hop"
+ },
+ {
+  "label": "Hip hop italiano delle origini nei centri sociali (Isola Posse al Corto Circuito, Old school Bologna, CS Cantiere), terzi",
+  "kind": "yt-videos",
+  "ref": [
+   "2JlXELR5vww",
+   "Cxnr5MB4hXs",
+   "SHCbVBiuXXs"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "nuovo:hip-hop"
+ }
+]

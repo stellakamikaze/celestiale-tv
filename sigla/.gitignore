@@ -1,0 +1,8 @@
+# tutto rigenerabile: venv (fonttools, numpy, scipy), font, traccia, render e provini
+.venv/
+out/
+public/bedstead-tv.ttf
+public/traccia.wav
+# spezzoni d'archivio di terzi: si riscaricano con scarica.py e prepara.py, non vanno in git
+clip/
+public/clip/

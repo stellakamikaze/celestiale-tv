@@ -1,0 +1,348 @@
+[
+ {
+  "label": "Pozzo di Miele, ex colleghi Olivetti e Honeywell Bull (ELEA 9003, interviste a Perotto e Filippazzi, Pregnana, 1963-2014)",
+  "kind": "yt-videos",
+  "ref": [
+   "ZuJJgeUUXZw",
+   "ZTDmerqIsJs",
+   "Yep_ajSOwpo",
+   "_bjNB8bOJmE",
+   "1a-AdyLnnYE",
+   "ptujBXHz7h4",
+   "mWkwrpupGH0",
+   "bmFw7lfmLvs",
+   "nPiiZSyn5_Q",
+   "UOpINFv3ynY",
+   "FlL5c3JE_KU",
+   "T5yU_vaIFik",
+   "_H3Z2P_YDlo",
+   "rGXD97544Dk",
+   "ABNwIglF1Ms"
+  ],
+  "tipo": "archivista",
+  "criterio": "AB",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "SalaGiochi1980, Cassette da edicola (puntate #1-#46 sul software in cassetta venduto in edicola per VIC-20, C64, Spectrum, MSX, 1984-1993)",
+  "kind": "yt-videos",
+  "ref": [
+   "G9oerdDXPjU",
+   "1BavbR3Qf6s",
+   "PjA0Dijj-Sg",
+   "YcZoAp1AGLQ",
+   "bSOVAtXYnYs",
+   "IRykKv9LnIU",
+   "zPAPS0PEWGc",
+   "XacNZuv48zc",
+   "6qo5ihVDQmc",
+   "vX2zvR7z3aE",
+   "6d3Sc6ONXIg",
+   "iziZo_xeQ8Y",
+   "-y7b7gU3Pf8",
+   "hW9LJNj74-w",
+   "ojm6kzx1FKo",
+   "2d48cUrfHg8",
+   "c0qcXTCgWY4",
+   "YiswnX7HMO4",
+   "SKHxPc2qiFc",
+   "Yv-DUH4k_L0",
+   "bFK_P7VyKpo",
+   "TR33u1IoQKw",
+   "pRgRYDpqDK8",
+   "j5U5FkNEulI",
+   "2B1mRvFLWYE",
+   "l48ud2Bl-VU",
+   "gBOyLYqbZ80",
+   "pQB_N3IGtBI",
+   "DH_iCqH1FV4",
+   "2X04eGT0L6w",
+   "1CbMwAK7hOk",
+   "rcEHIlfgqao",
+   "LpS-ZUuI8xE",
+   "6R5XyVHywOs",
+   "LQ2bGFyVfD0",
+   "ROD849dKKgc",
+   "EQpk_L49Hew",
+   "2hz4qz_NHiY",
+   "V-ILK1tbRr0",
+   "xTVqCPoRym0",
+   "p2vOOuKXNWQ",
+   "vDH4cvzOaXg",
+   "CfWIHdAZ8mw",
+   "F9tAQcP7sAI",
+   "FomNYPOxwFc",
+   "092lHZLBzCw"
+  ],
+  "tipo": "archivista",
+  "criterio": "A",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "Teleclic, spot di computer e corsi di informatica (Olivetti, Prodest, SAG con Massimo Lopez, Input, Vobis, anni '80-'90)",
+  "kind": "yt-playlist",
+  "ref": "PL_6UaxytEBSkY8YL2FS20MzA130pZz6l0",
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "nuovo:elettronica",
+  "must": "^(?!.*doppiaggio ia)(?=.*(?:computer|\\bpc\\b|olivetti|prodest|commodore|amiga|amstrad|\\bibm\\b|imac|macintosh|pentium|informatica|sinclair|zx spectrum|\\bmsx\\b|microsoft|windows|vobis|packard bell))"
+ },
+ {
+  "label": "repertivhs, VHS aziendali di tecnologia e telefonia (Olivetti multimedialità, telefonino SIP, Napoli città digitale, Tg3, 1990-2004)",
+  "kind": "yt-videos",
+  "ref": [
+   "EmCHEzQe-w4",
+   "Q_xK-1MJwGM",
+   "kpbKNY1ZpUo",
+   "N0sNmXvdLDk",
+   "sn-UEQcMbgc",
+   "VV69kmC9vF4",
+   "FBCRjQ30i7s",
+   "Mm5H5CZ03ZM",
+   "w3gUURxGCX8",
+   "e_oqNu62OgQ"
+  ],
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "Olivetti, caricamenti privati (Programma 101 e Adriano Olivetti in Rai, M20 in funzione)",
+  "kind": "yt-videos",
+  "ref": [
+   "4GwoNrYr9Ec",
+   "SW7UpI_PLpI",
+   "-tkW4Iw4AKg",
+   "SrYWu0LF7Y0"
+  ],
+  "tipo": "terzi",
+  "criterio": "A",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "Radiotelefonia italiana, collezione Gottero (documentario autoprodotto, radiotelefoni SIP e Italtel RTMI, mostra di Biella)",
+  "kind": "yt-videos",
+  "ref": [
+   "E79yUwYwzPw",
+   "LoVKuVKIwGc",
+   "P2kS9I-PQEo",
+   "WgRYY_RznpM",
+   "T0pSR0MTR9o"
+  ],
+  "tipo": "archivista",
+  "criterio": "AB",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "IA: computermuseo, il Millennium bug al TG1 e al TG3 e lo spot di Windows XP (1999-2001)",
+  "kind": "ia",
+  "ref": [
+   "PauraDelBacoSiOForseNoTg1NotteDel30Dicembre1999",
+   "TG1del311219991",
+   "TelegiornaleDel1Gennaio2000TG3",
+   "Milleniumbug19992000video",
+   "SpotWindowsXPMicrosoft"
+  ],
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "Mediamente (Rai 3 e Rai 2, 1995-2002), servizi e puntate registrati da privati e dagli ospiti",
+  "kind": "yt-videos",
+  "ref": [
+   "WeZB1pIhdfE",
+   "oJGFOKBDtNg",
+   "6kbwbSIFCaw",
+   "NNBeMHZPl_A",
+   "5cdUtXIBwho",
+   "3XxIMACQ1ow",
+   "zLXPaY_jBvc",
+   "5xEuzmxHtvg",
+   "f1NaQQO44Bg",
+   "23cNl4rn31M"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "Stefano Disegni, «Lo spacciatore di tecnologia» e Mediamente registrato in casa (Rai 2 e Rai 3, 2002)",
+  "kind": "yt-videos",
+  "ref": [
+   "yj3L-Pe2uGc",
+   "B5m7dksnBdA",
+   "474AiZ3uW7U",
+   "2v4PDqtSV5s",
+   "PFVJYiIP5Rw"
+  ],
+  "tipo": "autore",
+  "criterio": "AB",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "Neapolis (TGR Rai 3, 1999-2010): servizi su rete, software libero, videogiochi, videoarte e musica caricati dagli intervistati",
+  "kind": "yt-videos",
+  "ref": [
+   "ChkbuKxsN5E",
+   "ArA3VrSxX44",
+   "NJzEyH453yg",
+   "riErquyzJEE",
+   "xdFy7kwnvA0",
+   "INIq2QDzoOo",
+   "TWDiNoF4jS4",
+   "6jwz8v86AxM",
+   "M4w0yiMMnZI",
+   "_eC3_4JZZnE",
+   "CapgvEW_1QI",
+   "m0J4CElfvNw"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "Luigi Pagliarini (software art e robot art 1993-2015, Pescara Electronic Artists Meeting 2003-2005)",
+  "kind": "yt-channel",
+  "ref": "@LuigiPagliarini",
+  "tipo": "autore",
+  "criterio": "A",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "Computer grafica italiana, caricamenti singoli (Mario Sasso e la prima sigla 3D in una lezione del 2006, Hypgnosis Lab Napoli 1995-97, Tintoy 2 del 1996, demo vincitore del TRIP'99 di Firenze)",
+  "kind": "yt-videos",
+  "ref": [
+   "ciMhm7nB2Ek",
+   "nxlOLDSLrME",
+   "gQIU9MO0csw",
+   "CzMJdv5IOWs"
+  ],
+  "tipo": "terzi",
+  "criterio": "A",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "CSELT Torino: la voce del calcolatore, la sintesi vocale MUSA e la memoria degli ex ricercatori (1972-2017)",
+  "kind": "yt-videos",
+  "ref": [
+   "M8MwvQxTOYs",
+   "c_XZL4_WUcM",
+   "BtxdA8sAiXc",
+   "oHcR__boMOk",
+   "xSbXbmhmxvA",
+   "ynyM_qqXRsI",
+   "ospEPLtrPcs",
+   "2KrpTRGZDQM",
+   "07Yl6DjxqU0",
+   "5FmIQhgm8pI",
+   "ZtOLUzq7TBQ"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "Videotel SIP: spot e un raduno di utenti (1981-1990)",
+  "kind": "yt-videos",
+  "ref": [
+   "b-A7FLrKFG8",
+   "mXqgAqDIpEY",
+   "vqR4zDkAHs0",
+   "Mi6VH-GBeDI",
+   "XFCjoJ-tW1U",
+   "WhMaZayoBYg",
+   "MmCbZSmp8rE"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "Video On Line e il gruppo Grauso: redazionali, VOL e Grauso in TV (Cagliari 1994-2005)",
+  "kind": "yt-videos",
+  "ref": [
+   "Mh4Nec1Rxyw",
+   "Bg8-5zawM6A",
+   "ujepwaZZJAc",
+   "LdiC1ko8_UE",
+   "kryGucPAyPM",
+   "tgDp-bcalv4"
+  ],
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "Informatica in TV e in VHS: Tg2 Dossier «L'alba di Internet» 1995, SMAU 1994, PC Subito 1993, SMAU al TG3 1998, Big! 1993, VIC-20 a OK il prezzo è giusto 1983, spot dell'Enciclopedia del Computer Basic",
+  "kind": "yt-videos",
+  "ref": [
+   "43ks413_czo",
+   "vdOSX14Mt0w",
+   "SOY2qTjuazA",
+   "nXd1b1iZHMo",
+   "uBy_ivzQ7y8",
+   "GJT7zrmt9ls",
+   "XANgm6HUgXs"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "Televideo agli inizi: prove tecniche e pagine dimostrative registrate dal televisore (1982-1997)",
+  "kind": "yt-videos",
+  "ref": [
+   "E7-LMaYrA6Y",
+   "3dgdBFgqnHA",
+   "nuhf8Fr6XcQ",
+   "IaQ3cSoB75w",
+   "EBItf3UxXWA",
+   "8ZYDwAD-jJs",
+   "Fi0PrZtYsak",
+   "a4CDzbuLsxg",
+   "Sc3B2O6wgBs",
+   "RgPIx1kyfKo",
+   "2DYHR92YMvU"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "Calcolatori italiani raccontati da chi c'era: la CEP di Pisa (intervista del 2002), Gastone Garziera della Olivetti e l'Elea 9003 nelle scuole",
+  "kind": "yt-videos",
+  "ref": [
+   "SyzwODRsKyY",
+   "skI1gUt8LW4",
+   "jLrzZwwySug",
+   "znapjNYK7sE"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "nuovo:elettronica"
+ },
+ {
+  "label": "Archeologia Informatica e testimoni della telematica (BBS e Fidonet, phreaking, gruppi hacker anni '90, storia del videogioco e dei computer italiani; convegni 2019-2024 e testimonianze)",
+  "kind": "yt-videos",
+  "ref": [
+   "LztTp-S8Wgs",
+   "bO4gWvOPIfI",
+   "wec5tt9OPN0",
+   "hb0HU11FHZ0",
+   "2nfLBcclkV8",
+   "GGCAVyudfYc",
+   "BZZwhJK0XxM",
+   "kQnEGDcs2zM",
+   "cTt-1-PwEdE",
+   "AvfXr1e75B0",
+   "5iS573z618c",
+   "wr2MwNbhfhs",
+   "CJHI667kFv4",
+   "UzmnmHNBWbQ"
+  ],
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "nuovo:elettronica"
+ }
+]

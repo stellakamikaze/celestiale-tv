@@ -1,0 +1,169 @@
+[
+ {
+  "label": "TMO Gaeta (archivio di Gaetano Spapecchia dagli anni '80: servizi locali, calcio, PFM, Osanna, Ian Paice, Battisti con i Chattanooga, legge sulle telestreet)",
+  "kind": "yt-channel",
+  "ref": "@TMOGaeta",
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "tv-registrata",
+  "must": "(?i)^(?!.*(FRECCIAROSSA|MADNESS PIZZA|REOPENING|SMILYCITY|WHO KNOWS|GHIACCIAIO MIAGE|EIT ICT|PROMO DI))"
+ },
+ {
+  "label": "Ottava Nota di Richard Benson (TV locale romana, puntate integrali da VHS, 1995-2002)",
+  "kind": "yt-channel",
+  "ref": "@BrigateBenson",
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "tv-registrata",
+  "must": "^(?!.*(xelmavir|remaster)).*(ottava nota|lupo solitario|inceneritore|alpheus)"
+ },
+ {
+  "label": "sipsun8, registrazioni private di Rai 3 (Fuori Orario, Carmelo Bene, Cartolina di Barbato, TG3)",
+  "kind": "yt-channel",
+  "ref": "@sipsun8",
+  "tipo": "archivista",
+  "criterio": "AB",
+  "canale": "tv-registrata",
+  "must": "^(?!.*(\\bblob\\b|castel ?porziano|anno mille|bene e enrico ghezzi|montand|marley|\\bsting\\b|gil evans|debord|welles|tsukamoto|\\.mov\\b)).*(fuori or[a]?rio|schegge|tg3|cartolina|rai ?3|carmelo bene|rainews)"
+ },
+ {
+  "label": "ARVITER Oglio-Po (videoteca di Casalmaggiore: teatro, concerti, cortei antinucleari, 1972-1999)",
+  "kind": "yt-channel",
+  "ref": "@gigisabbioni",
+  "tipo": "archivista",
+  "criterio": "AB",
+  "canale": "tv-registrata",
+  "must": "(19[6-9]\\d|-\\s?(8\\d|9\\d)\\b)"
+ },
+ {
+  "label": "Firenze Media (TV private toscane e romane, fine anni '70-anni '90: Canale 48, Tele Libera Firenze, JTV Teens' TV, PIN, Tele Roma 56, Rete 37)",
+  "kind": "yt-channel",
+  "ref": "@FirenzeMedia",
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "tv-registrata",
+  "must": "canale ?(48|10|50)\\b|50 ?canale|tele ?libera|jtv|teleregione|tele ?roma|navova|gbr|prima ?rete|\\bpin\\b|maremma|pistoia|rtv ?38|toscana|firenze|locali|rete ?37|tele ?37|elefante|telemondo|rete ?amica|\\btvr\\b|teleitalia|tele ?nazione|\\bttn\\b|antenna ?nord"
+ },
+ {
+  "label": "Firenzeprima (Canale 48, Teleregione Toscana, Canale 10: Narciso Parigi, Caggese, «La famiglia Ciabatti», 1976-1998)",
+  "kind": "yt-channel",
+  "ref": "@FirenzePrima",
+  "tipo": "archivista",
+  "criterio": "AB",
+  "canale": "tv-registrata",
+  "must": "canale ?(48|10)\\b|teleregione|toscana ?tv|tele ?libera|canale dei bambini|narciso|grillo canterino|caggese|ciabatti|salinelli|bottegone|firenze|fiorentin"
+ },
+ {
+  "label": "pino ecuba (archivio storico di Canale 21 Napoli: Festival di Napoli, Piedigrotta, Nino Taranto, Sergio Bruni, 1978-1986)",
+  "kind": "yt-channel",
+  "ref": "@pinoecuba",
+  "tipo": "autore",
+  "criterio": "AB",
+  "canale": "tv-registrata",
+  "must": "archivio storico|historical archive|piedigrotta|festival di napoli|nino taranto|sergio bruni|fatebenefratelli|19[5-9]\\d"
+ },
+ {
+  "label": "Sard TV Retrò (spot, promo e comicità delle TV private sarde, 1986-2004: Videolina, Sardegna Uno, TeleCostaSmeralda)",
+  "kind": "yt-channel",
+  "ref": "@sardtvretro",
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "tv-registrata"
+ },
+ {
+  "label": "TV private siciliane, terzi (Teletna, Sestarete, Antenna Sicilia, Video PA, anni '80-'90)",
+  "kind": "yt-videos",
+  "ref": [
+   "GB6Bqy8wFRg",
+   "5HA05M-v5MU",
+   "H6yl_prqk_w",
+   "cH8BmTFwRm8",
+   "XZPqdFmtMB0",
+   "P8fFmtFtd2E",
+   "ZKUYHtOe-zI",
+   "5OezLw9C1v0",
+   "9Glm1nr2DwU"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "tv-registrata"
+ },
+ {
+  "label": "TV private piemontesi e liguri, terzi (Telegenova 1978-1994, Videogruppo 1995-1997, Piemonte in Piazza 1991, Quarta Rete Leinì 1994)",
+  "kind": "yt-videos",
+  "ref": [
+   "0vjsMcogpYM",
+   "zAFCjOg0Fzk",
+   "4J2OxVU2kOY",
+   "cf0Twunb2jc",
+   "64c3NZeXEtg",
+   "XHV9g6fIG7U",
+   "izmqONDK1pg"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "tv-registrata"
+ },
+ {
+  "label": "IA: Digital Puglia (sitcom e programmi delle TV pugliesi: Antenna Sud, «Medici al Capolinea», Pignataro, 1999-2003)",
+  "kind": "ia-query",
+  "ref": "uploader:INDIRIZZO-TOLTO",
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "tv-registrata"
+ },
+ {
+  "label": "IA: Fabio Pani (Jazz in Sardegna su Videolina 1988-89, cronaca degli attentati del 1993, Cerri e Intra 1992, graffiti di Vimodrone)",
+  "kind": "ia-query",
+  "ref": "uploader:INDIRIZZO-TOLTO AND date:[1980-01-01 TO 1999-12-31]",
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "tv-registrata",
+  "must": "b\\.?\\s?b\\.?\\s?king|gillespie|attentat|palestro|vimodrone|graffiti|cerri"
+ },
+ {
+  "label": "IA: Carnevale e TV di Viareggio (Canale 39: corsi del Carnevale 1983-1997, «Canzonetta» 1977-1994, «Il Personaggio», 39news)",
+  "kind": "ia-query",
+  "ref": "uploader:INDIRIZZO-TOLTO AND (title:viareggio OR title:canzonetta OR title:personaggio OR title:versiliana OR title:39news) AND date:[1950-01-01 TO 1999-12-31] AND mediatype:movies",
+  "tipo": "archivista",
+  "criterio": "AB",
+  "canale": "tv-registrata"
+ },
+ {
+  "label": "IA: TV locali italiane in TV-DX (EifelDX, Italia 1984 e Spagna 1985-1994)",
+  "kind": "ia",
+  "ref": [
+   "youtube-RE3ChoLxVtw",
+   "youtube-s93WJ_UI39g",
+   "youtube-ZvhSf3ECnpw",
+   "youtube-gfY53PB4ZCQ",
+   "youtube-BD6Q4eldYv8",
+   "youtube-hSzbMWJ45S4",
+   "youtube-usEqPEs4Kcc",
+   "youtube-rWqly9Z-DSw",
+   "youtube-09oU0NEPpB8",
+   "youtube-9zuMCJDsjlU",
+   "youtube-FI6oIOvJyWA",
+   "youtube-YLpG7CKX7bk",
+   "youtube-QG6Qr0jzVLc",
+   "youtube-lB1et1RGoJ4",
+   "youtube-PaMESY6E7HQ",
+   "youtube--bIGMSEhFm8",
+   "youtube-h6ATNIE2AoE"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "tv-registrata"
+ },
+ {
+  "label": "IA: Sicilia in TV locale (Telecolor Catania 1982, Canale 21 Palermo sulla strage di Capaci 1992)",
+  "kind": "ia",
+  "ref": [
+   "telecolor-catania-1982",
+   "Canale21-ServizioSuGiovanniFalconeELaStrageDiCapaci"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "tv-registrata"
+ }
+]

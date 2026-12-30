@@ -1,0 +1,39 @@
+{
+ "aggiornato": "17/10/2026",
+ "totale": {
+  "video": 2242,
+  "ore": 576.0
+ },
+ "gruppi": [
+  {
+   "nome": "tv locali e vhs",
+   "video": 1311,
+   "ore": 231.5
+  },
+  {
+   "nome": "concerti",
+   "video": 402,
+   "ore": 122.7
+  },
+  {
+   "nome": "movimenti",
+   "video": 300,
+   "ore": 90.2
+  },
+  {
+   "nome": "teatro",
+   "video": 201,
+   "ore": 118.9
+  },
+  {
+   "nome": "ubuweb",
+   "video": 17,
+   "ore": 11.0
+  },
+  {
+   "nome": "controcultura",
+   "video": 11,
+   "ore": 1.7
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+# Header di sicurezza di celestiale.org, letti da Workers Static Assets.
+# La CSP è effettiva dal 19/11/2026 (Report-Only dal 17/10), con player e banner provati nel browser.
+# Referrer-Policy resta strict-origin-when-cross-origin: con no-referrer i player YouTube rifiutano l'embed.
+# Permissions-Policy non tocca autoplay, fullscreen, encrypted-media e picture-in-picture, che servono ai player.
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://www.youtube.com https://s.ytimg.com https://player.vimeo.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com https://player.vimeo.com; img-src 'self' data: https://i.ytimg.com https://archive.org https://*.archive.org https://i.vimeocdn.com; media-src 'self' https://archive.org https://*.archive.org blob:; connect-src 'self' https://archive.org https://*.archive.org; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; worker-src 'self' blob:
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# I font non hanno l'impronta nel nome: una settimana.
+/fonts/*
+  Cache-Control: public, max-age=604800

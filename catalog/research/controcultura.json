@@ -1,0 +1,293 @@
+[
+ {
+  "label": "Candida TV, puntate (telestreet Roma)",
+  "kind": "ia",
+  "ref": [
+   "Candida2Puntata",
+   "Candida3Puntata",
+   "CandidatvPuntata3",
+   "Candida4Puntata",
+   "Candida5Puntata",
+   "Candida6Puntata",
+   "Candida7Puntata",
+   "Candida8Puntata",
+   "CandidatvPuntata9"
+  ],
+  "tipo": "collettivo",
+  "criterio": "B"
+ },
+ {
+  "label": "Teleimmagini e RobaVideo (telestreet XM24 Bologna)",
+  "kind": "ia-query",
+  "ref": "uploader:INDIRIZZO-TOLTO",
+  "tipo": "collettivo",
+  "criterio": "B"
+ },
+ {
+  "label": "InsuTV Napoli (Una montagna di balle, Wasting Naples)",
+  "kind": "ia-query",
+  "ref": "uploader:INDIRIZZO-TOLTO",
+  "tipo": "collettivo",
+  "criterio": "B"
+ },
+ {
+  "label": "OrfeoTV, la nascita (Bologna 2002) e Transmediale 2004",
+  "kind": "ia",
+  "ref": [
+   "orfeos-birth",
+   "CirodAnielloOrfeoTVTransmediale"
+  ],
+  "tipo": "autore",
+  "criterio": "B"
+ },
+ {
+  "label": "Telestreet, documentari di Tim Parish (2004-2005, con Bifo)",
+  "kind": "ia",
+  "ref": [
+   "Telestreets",
+   "telestreet2"
+  ],
+  "tipo": "terzi",
+  "criterio": "B"
+ },
+ {
+  "label": "ironriot (mediattivismo bolognese: XM24, TPO, Grifi, Sexyshock)",
+  "kind": "ia-query",
+  "ref": "uploader:INDIRIZZO-TOLTO",
+  "tipo": "collettivo",
+  "criterio": "B"
+ },
+ {
+  "label": "Telestreet su YouTube (Spegnila TV, Teleimmagini, InsuTV)",
+  "kind": "yt-videos",
+  "ref": [
+   "SrU1pFp_maw",
+   "yO_97hC0_DE",
+   "uSn1xwOEOFc",
+   "WJuLtjh9q_A",
+   "9UH-3q235Sw"
+  ],
+  "tipo": "terzi",
+  "criterio": "B"
+ },
+ {
+  "label": "Tommaso Tozzi (Hacker Art BBS 1990, Strano Network)",
+  "kind": "yt-channel",
+  "ref": "@tommasotozzi",
+  "tipo": "autore",
+  "criterio": "A",
+  "not": "lezion|webinar|didattic|corso |convegno"
+ },
+ {
+  "label": "Giovanotti Mondani Meccanici (computer art Firenze 1984-93)",
+  "kind": "yt-channel",
+  "ref": "@GiovanottiMondaniMeccanici",
+  "tipo": "ufficiale",
+  "criterio": "A"
+ },
+ {
+  "label": "GMM, caricamenti di Antonio Glessi",
+  "kind": "yt-videos",
+  "ref": [
+   "Z1ikrkvjNt0",
+   "vgaj3m3ShnM"
+  ],
+  "tipo": "autore",
+  "criterio": "A"
+ },
+ {
+  "label": "Correnti Magnetiche (Canali e Sinigaglia, dal 1985)",
+  "kind": "yt-playlist",
+  "ref": "PLF8F074A9BEE7120D",
+  "tipo": "autore",
+  "criterio": "A"
+ },
+ {
+  "label": "Giacomo Verde, canale personale (videoarte, tecnoteatro)",
+  "kind": "yt-channel",
+  "ref": "@verdegiac",
+  "tipo": "autore",
+  "criterio": "A"
+ },
+ {
+  "label": "I_PAD Archivio Giacomo Verde (VHS, Hi8, Betacam restaurati)",
+  "kind": "yt-channel",
+  "ref": "@I_PADGIACOMOVERDE",
+  "tipo": "ufficiale",
+  "criterio": "A"
+ },
+ {
+  "label": "Solo Limoni, G8 2001 (Giacomo Verde e Lello Voce)",
+  "kind": "yt-videos",
+  "ref": [
+   "MBEYx40E3c4"
+  ],
+  "tipo": "terzi",
+  "criterio": "B"
+ },
+ {
+  "label": "Freaknet Medialab Catania (Antenna Sicilia 2001, VJKar 2005)",
+  "kind": "yt-videos",
+  "ref": [
+   "Am4kDeeILbw",
+   "ynPwi5bg3CU"
+  ],
+  "tipo": "autore",
+  "criterio": "B"
+ },
+ {
+  "label": "Torazine, video (2000 circa)",
+  "kind": "yt-videos",
+  "ref": [
+   "oJXjYMr1xss"
+  ],
+  "tipo": "terzi",
+  "criterio": "A"
+ },
+ {
+  "label": "Cox18 / Calusca (Primo Moroni, Mutoid 1991, T.A.Z. 1997, concerti)",
+  "kind": "ia-query",
+  "ref": "uploader:INDIRIZZO-TOLTO AND NOT title:slam",
+  "tipo": "ufficiale",
+  "criterio": "A",
+  "not": "slam"
+ },
+ {
+  "label": "Damage Control Video / Medialab Forte Prenestino",
+  "kind": "ia-query",
+  "ref": "uploader:INDIRIZZO-TOLTO",
+  "tipo": "collettivo",
+  "criterio": "B"
+ },
+ {
+  "label": "Forte Prenestino, video singoli (Jello Biafra 2010, IoStoQueer 2008)",
+  "kind": "ia",
+  "ref": [
+   "JelloBiafracaliforniaUberAllesCsoaFortePrenestino",
+   "IostoqueerCatwalkfortePrenestino2008",
+   "GAZA1MAGGIOFORTE20185Mbps",
+   "BlobMaghreb_697",
+   "GraffitiJamPppVersusCasaPound",
+   "SanPrecario",
+   "14Dicembre2010"
+  ],
+  "tipo": "terzi",
+  "criterio": "B"
+ },
+ {
+  "label": "Torino Hardcore (doc. Spinelli) e demo punk sardi anni '90",
+  "kind": "ia",
+  "ref": [
+   "torino-hardcore",
+   "deadman-villasor-ca-1998-hardcore-punk",
+   "deadman-punk-cagliari-1998-480p-30fps-h-264-128kbit-aac",
+   "the-thugs-non-tocarmi-demo-1996-italia-punk-360p-25fps-h-264-128kbit-aac"
+  ],
+  "tipo": "terzi",
+  "criterio": "A"
+ },
+ {
+  "label": "Echaurren su Telemarket 2004 e Lavorare con lentezza (Radio Alice)",
+  "kind": "ia",
+  "ref": [
+   "echaurren-su-carta-rovereto-biblioteca-civica-servizio-su-telemarket-ottobre-2004",
+   "lavorare_con_lentezza_radio_alice"
+  ],
+  "tipo": "terzi",
+  "criterio": "A"
+ },
+ {
+  "label": "Marco Philopat (L'edicola che non c'è)",
+  "kind": "yt-channel",
+  "ref": "@marcophilopat5636",
+  "tipo": "autore",
+  "criterio": "A",
+  "not": "slam"
+ },
+ {
+  "label": "Agenzia X, booktrailer con girato d'epoca",
+  "kind": "yt-playlist",
+  "ref": "PLlr6MC67dO0_nrByKJr5g9kEep4GIuOjp",
+  "tipo": "terzi",
+  "criterio": "A",
+  "not": "slam"
+ },
+ {
+  "label": "MILANO VINTAGE TV (Punx Milano 1984, Milano d'archivio)",
+  "kind": "yt-channel",
+  "ref": "@milanovintage",
+  "tipo": "terzi",
+  "criterio": "B"
+ },
+ {
+  "label": "Leleprox (Onda Rossa Posse 1990, Punx 1984, Militant Rap 1994)",
+  "kind": "yt-channel",
+  "ref": "@Leleprox",
+  "tipo": "terzi",
+  "criterio": "B"
+ },
+ {
+  "label": "Bolo Bellheimer Zero, documentari (Leoncavallo 1989, Laida Bologna)",
+  "kind": "yt-videos",
+  "ref": [
+   "RA4Yuuhkbuc",
+   "4_APdgRY7iM"
+  ],
+  "tipo": "terzi",
+  "criterio": "B"
+ },
+ {
+  "label": "PunK@BOChannel (punkumentario su Bologna)",
+  "kind": "yt-channel",
+  "ref": "@PunkaBOchannel",
+  "tipo": "autore",
+  "criterio": "A"
+ },
+ {
+  "label": "Isola nel Kantiere Bologna 1990-92",
+  "kind": "yt-videos",
+  "ref": [
+   "u4KLI8lCUB8",
+   "_QUorcyt860",
+   "pBehl_MxZY8"
+  ],
+  "tipo": "terzi",
+  "criterio": "B"
+ },
+ {
+  "label": "Punk live in spazi occupati (El Paso Torino 1988-96, Indigesti 1987)",
+  "kind": "yt-videos",
+  "ref": [
+   "k9vzlyLavJ0",
+   "c7fmpaVWsgg",
+   "sx10gDkq7sk",
+   "vqUztnr22oY"
+  ],
+  "tipo": "terzi",
+  "criterio": "B"
+ },
+ {
+  "label": "Re Nudo Pop Festival, Zerbo 1972 e 1973",
+  "kind": "yt-videos",
+  "ref": [
+   "etYCLVqX-0Q",
+   "60DgNN5xSD4"
+  ],
+  "tipo": "terzi",
+  "criterio": "B"
+ },
+ {
+  "label": "Movimento studentesco 1990: la Pantera",
+  "kind": "yt-playlist",
+  "ref": "PL28136337C6BDCB53",
+  "tipo": "terzi",
+  "criterio": "B"
+ },
+ {
+  "label": "Padova Stories (cassette di TG locali anni '80-'90)",
+  "kind": "yt-channel",
+  "ref": "@padovastories",
+  "tipo": "terzi",
+  "criterio": "B"
+ }
+]

@@ -1,0 +1,31 @@
+// Celestiale come Worker con file statici (Cloudflare Workers Static Assets). Il codice in worker/index.js gira solo
+// su /api/*: le visite verso Plausible (/api/e) e le segnalazioni (/api/segnala). Pagine, dati dei canali, asset e font
+// restano statici e non consumano richieste del Worker.
+//
+// Prima di pubblicare una copia tua:
+//   1. npx wrangler login
+//   2. npx wrangler kv namespace create SEGNALAZIONI   e metti qui sotto l'id che stampa
+//   3. metti il tuo dominio in "routes", oppure togli "routes" e scrivi "workers_dev": true
+//   4. cambia dominio, contatti e privacy in tools/prerender.mjs, index.html e src/content/about.ts
+//   5. npm run deploy
+{
+  "name": "celestiale",
+  "compatibility_date": "2026-10-01",
+  "main": "worker/index.js",
+  "workers_dev": false,
+  "observability": { "enabled": true },
+  "routes": [{ "pattern": "tv.example.org", "custom_domain": true }],
+  // Segnalazioni di fonti da salvare (worker/segnala.js), lette con npm run segnalazioni.
+  "kv_namespaces": [{ "binding": "SEGNALAZIONI", "id": "00000000000000000000000000000000" }],
+  // Limiti per IP sulle API (worker/index.js). namespace_id deve essere unico nel tuo account.
+  "ratelimits": [
+    { "name": "LIMITE_VISITE", "namespace_id": "1001", "simple": { "limit": 60, "period": 60 } },
+    { "name": "LIMITE_SEGNALA", "namespace_id": "1002", "simple": { "limit": 5, "period": 60 } }
+  ],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
+    "not_found_handling": "404-page"
+  }
+}

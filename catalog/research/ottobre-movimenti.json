@@ -1,0 +1,326 @@
+[
+ {
+  "label": "pugliantagonista (cortei, presidi e centri sociali in Puglia, 1991-2026, quasi tutto dal 2005)",
+  "kind": "yt-channel",
+  "ref": "@pugliantagonista",
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "movimenti",
+  "must": "^(?!.*(capossela|buena vista|bodeguita|amsterdam|caraballo))"
+ },
+ {
+  "label": "Videobase (Lajolo, Lombardi, Leonardi): due videotape militanti 1972-1975 e due presentazioni del 2013",
+  "kind": "yt-videos",
+  "ref": [
+   "zcQ2w7D-1Zo",
+   "NJkCaWCbyns",
+   "WD-LulQzJ6c",
+   "lxxrWcPTq2g"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "movimenti"
+ },
+ {
+  "label": "IA: Italian Tapes Archive, radio di movimento (Radio Alice, Onda Rossa, Black Out, Sherwood, Popolare, Città Futura Torino, 1976-1984)",
+  "kind": "ia",
+  "ref": [
+   "autonomia_202402"
+  ],
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "movimenti"
+ },
+ {
+  "label": "Teknival e free party in Italia (diari video, Teknival Italia 98, Bolsena, Bassano, Roma, Col de Larche, Carsoli, 1997-2006)",
+  "kind": "yt-videos",
+  "ref": [
+   "pz-CE_XDLHE",
+   "M45XJvioYEk",
+   "n7evMSHyUc4",
+   "nirS0tHiNxg",
+   "3P1LoGUk6Q0",
+   "Vf97QRxic64",
+   "mTMZLpla2zY",
+   "WSMHjv9mpcs"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "movimenti"
+ },
+ {
+  "label": "IA: radio libere raccontate (Parma «quando le radio erano libere» 2013, Radio Belluno Libera 1977)",
+  "kind": "ia",
+  "ref": [
+   "Parmachericorda-Majo-Radio-Libere",
+   "RADIOBELLUNOLIBERA.UNASTORIADEL1977_201305"
+  ],
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "movimenti"
+ },
+ {
+  "label": "Centro Studi Libertari / Archivio G. Pinelli, Milano (incontro anarchico di Venezia 1984, «Pinelli: una storia», interviste sulla resistenza anarchica 1995, funerali di Pinelli 1969)",
+  "kind": "yt-channel",
+  "ref": "@csl.pinelli",
+  "tipo": "archivista",
+  "criterio": "AB",
+  "canale": "movimenti",
+  "must": "^(?!.*(Bookchin|Machno|Cuba|Maggio 1968 in Francia|Spagna 1936|Abel Paz|Colin Ward|Ballad of Pinelli))"
+ },
+ {
+  "label": "ARCHIMOVI, Associazione per un Archivio dei Movimenti a Genova (manifestazione femminista 1976, il '68 genovese, centro storico, cortei 2018-2019)",
+  "kind": "yt-channel",
+  "ref": "@associazioneperunarchiviod8739",
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "movimenti",
+  "must": "^(?!.*(Cile|Presentazione|libro .* youtube|Trailer|Passerini|curator))"
+ },
+ {
+  "label": "Luigi Piccioni, storia orale dei movimenti a Pisa (Guido Cerbai racconta, occupazioni studentesche, Proietti e Gaslini a Roma 1975, 1965-2024)",
+  "kind": "yt-videos",
+  "ref": [
+   "pXJO-RM1Ka4",
+   "zzv6stCKxmY",
+   "AIphzcbZEjA",
+   "mXS27Yosn_Y",
+   "EuUgIHz3dsI",
+   "LLz_WIeGywo",
+   "Jx4CklT2LC0",
+   "q0xDgkDzA2E",
+   "NA5nQTNekBc",
+   "M-mfbHBaVts",
+   "jfKEdINcIY4",
+   "D-KtzzQVlbE",
+   "OVuFPy8Pj2E"
+  ],
+  "tipo": "autore",
+  "criterio": "B",
+  "canale": "movimenti"
+ },
+ {
+  "label": "IA: Laboratorio sociale e CSA Asilo Politico di Salerno (movimento disoccupati, sgomberi, Radio Asilo Politico, 2008-2011)",
+  "kind": "ia-query",
+  "ref": "uploader:INDIRIZZO-TOLTO AND mediatype:movies AND -collection:hackmeeting AND -collection:ourmedia AND -identifier:(MafiaSp OR Salerno23.12.2008MovimentoCorsistiSalernitaniInLottaPerIlLavoro_801 OR Salerno23.12.2008MovimentoCorsistiSalernitaniInLottaPerIlLavoro_274 OR GiornateDiLotteMovimentoDisoccupatiSalernitaniNotteInoltrata)",
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "movimenti",
+  "must": "^(?!.*(Greacia|Chicago|Conspiraci|World ?Naked|Hachers|Ground Noise|Sex Workers|schiavit))"
+ },
+ {
+  "label": "IA: Fuochi nella pianura (conferenza del Centro Lorusso-Giuliani sul marzo '77, videoclip di Free Republic sul 1967-69)",
+  "kind": "ia",
+  "ref": [
+   "conferenza-marzo-77",
+   "20210105_20210105_2002",
+   "01-nessun-lavoro"
+  ],
+  "tipo": "archivista",
+  "criterio": "AB",
+  "canale": "movimenti"
+ },
+ {
+  "label": "IA: inchiesta operaia e conricerca (Enzima rosso sullo sciopero di Civita Castellana 1955, Porto Marghera 1960-80 al Politecnico di Torino 2011, convegno all'Arci Scighera 2011)",
+  "kind": "ia",
+  "ref": [
+   "EnzimaRosso-LaRepubblicaAutonomaDiCivitaCastellana.RedEnzyme-",
+   "quando-il-potere-e-operaio",
+   "dal-postfordismo-al-precariato-quale-militanza"
+  ],
+  "tipo": "collettivo",
+  "criterio": "AB",
+  "canale": "movimenti"
+ },
+ {
+  "label": "Fabbriche di elettrodomestici raccontate dagli ex dipendenti: Zanussi, Becchi, Indesit, Ignis (2016-2018)",
+  "kind": "yt-videos",
+  "ref": [
+   "AHOu16-FShk",
+   "8a6pmRcMN0w",
+   "FcPJi_lVxHA",
+   "ydspy3cJAPY",
+   "snaHwkNM6rw",
+   "MZ57NuQsxPU",
+   "hubT1wmY3YY"
+  ],
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "movimenti"
+ },
+ {
+  "label": "Mediacrew Casematte (L'Aquila dopo il terremoto: Presidio permanente, assemblee, carriole, cortei, dal 2010)",
+  "kind": "yt-channel",
+  "ref": "@MediaCrewCasematte",
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "movimenti",
+  "must": "assemblea|presidio|carriol|corteo|2010|2011|terremoto"
+ },
+ {
+  "label": "Global Project (web TV dei movimenti del Nord-Est: sgomberi, occupazioni, No Tav, No Dal Molin, 2008-oggi)",
+  "kind": "yt-channel",
+  "ref": "@globaltvproject",
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "movimenti",
+  "must": "sgombero|occupa|centro sociale|rivolta|pedro|morion|macao|valle|no tav|no dal molin|corteo"
+ },
+ {
+  "label": "IA: archivio No Tav di un privato (Val di Susa, riprese e servizi TG, 2005-2015)",
+  "kind": "ia",
+  "ref": [
+   "NoTav-ValDiSusa-Torino-lione",
+   "NoTav-Valsusa",
+   "LaValsusaMilitarizzata",
+   "NoTavValDiSusa",
+   "NO_TAV",
+   "14Marzo2015GrandiOpereEDirittiFondamentaliDiCittadiniEComunitLocali"
+  ],
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "movimenti"
+ },
+ {
+  "label": "IA: Insane Autoproduzioni (G8 Roma 2009, studentato Pigneto, COP15 Copenaghen, 2009)",
+  "kind": "ia",
+  "ref": [
+   "NeverTrustACop-DamageControlVideo",
+   "G8_roma2009_corteo_sapienza_77",
+   "occupazione_studentato_pigneto_0807",
+   "DenmarkAsGuantanamoInsideThePrison",
+   "HitTheProduction_13-12-09_copenhagen"
+  ],
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "movimenti"
+ },
+ {
+  "label": "agitazioni (controinformazione video da Milano: cortei, sgomberi, centri sociali, No Tav, 1994-2013)",
+  "kind": "yt-channel",
+  "ref": "@agitazioni",
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "movimenti",
+  "must": "^(?!.*(?:coca cola|brel|ramallah|atene|athens|exarcheia|berlino|londra|mexico|tlaltelolco|palestine|libano|japan|grecia|z[üu]ri|u\\.s\\.a|gaza|shebab|bourj|\\[[^\\]]*\\bENG\\b|ENG SUB|FR-EN))"
+ },
+ {
+  "label": "Tienilammente ScanZiamo le Scorie (la rivolta di Scanzano Jonico, novembre 2003)",
+  "kind": "yt-channel",
+  "ref": "@tienilammentescanziamolesc4086",
+  "tipo": "collettivo",
+  "criterio": "B",
+  "canale": "movimenti",
+  "must": "^(?!\\s*(?:VTS|video 20))"
+ },
+ {
+  "label": "Femminismo in piazza e nei collettivi, anni '70 (8 marzo 1972 e 1976, Parco Lambro, self-help)",
+  "kind": "yt-videos",
+  "ref": [
+   "54hWnpW_MWk",
+   "Trz2_PShhi8",
+   "sRbB_RDjpWc",
+   "rBMDXjzlsTs",
+   "SkpQOq0FhY0",
+   "npSprzA2JfM"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "movimenti"
+ },
+ {
+  "label": "Antinucleare e pacifismo: Comiso 1983, Montalto di Castro, CEDIP Catania 1981-86, Scanzano 2003",
+  "kind": "yt-videos",
+  "ref": [
+   "m11LTN-EZEc",
+   "aCogbbsYd_w",
+   "k6PK3c-791Y",
+   "xqCQ1fXrcos",
+   "ha0Oee7Aghc",
+   "e1_8diwiKVA"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "movimenti"
+ },
+ {
+  "label": "Territori contro: Scanzano 2003, Acerra 2009, Chiaiano (girato amatoriale e un documentario autoprodotto)",
+  "kind": "yt-videos",
+  "ref": [
+   "emudGXexNHc",
+   "gTHs3NY0wXI",
+   "lVh2_qDtM1o",
+   "mgPVW53k_j4"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "movimenti"
+ },
+ {
+  "label": "Lotta per la casa a Roma: San Basilio 1974 (testimonianze e documentario di quartiere)",
+  "kind": "yt-videos",
+  "ref": [
+   "zEmTou8OVP4",
+   "VktEkdA82Ro",
+   "fmcTQm47w5A"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "movimenti"
+ },
+ {
+  "label": "Rosarno 2010: la rivolta dei braccianti e l'anno dopo",
+  "kind": "yt-videos",
+  "ref": [
+   "mRY49ue5ZL0",
+   "Ijvgaz0E_4I",
+   "swjnQ2Oz0PQ",
+   "_9kpFkoJ6N4",
+   "OnN44ZVs7Wo",
+   "oqoPmhvRCCo",
+   "of4dOlJiG6A",
+   "vQLBMkXMk7c",
+   "D_oe76ppOL4"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "movimenti"
+ },
+ {
+  "label": "IA: No TAV, raccolte di Luciano Davi (presidi, cortei e servizi TG sulla Val di Susa, 2005-2015)",
+  "kind": "ia-query",
+  "ref": "uploader:INDIRIZZO-TOLTO AND mediatype:movies",
+  "tipo": "archivista",
+  "criterio": "B",
+  "canale": "movimenti",
+  "must": "^(?!.*(\\biene\\b|che.?tempo|studio.?aperto|ambiente.?italia|al.?jazeera|matrix|ballar|crozza|celentano|sovranit|gassati.col.cs|servizio.rai3.luglio.2011))"
+ },
+ {
+  "label": "IA: lotte territoriali, caricamenti singoli (No Ponte, No Dal Molin, Celestini a Chiaiano, Val di Susa, consultori, 2008-2013)",
+  "kind": "ia",
+  "ref": [
+   "NOPONTE",
+   "NOPONTE_NOTAV",
+   "NoPonte_811",
+   "CHIAIANO_MANIFESTAZIONE_DEL_PRIMO_GIUGNO",
+   "Incontro_con_Variati_e_Cacciari_al_Presidio_Permanente_No_Dal_Molin_28-5-08",
+   "ComeUnPresagioExt03",
+   "Nachoinvalle",
+   "RiprendiamociIConsultori"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "movimenti"
+ },
+ {
+  "label": "IA: Arcigay Messina (Franco Grillini intervistato da una TV locale 1991, dibattito con Graziella Bertozzo 1992)",
+  "kind": "ia",
+  "ref": [
+   "FrancoGrilliniIntervistatoAllArcigayDiMessinaItalia1991",
+   "GraziellaBertozzoVisitaLArcigayDiMessinaItalia1992"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "movimenti"
+ }
+]

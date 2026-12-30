@@ -1,0 +1,105 @@
+[
+ {
+  "label": "Simone Carella (Festival dei Poeti di Ostia 1994, Beat 72, Il Poema di AS a Settecamini)",
+  "kind": "yt-channel",
+  "ref": "@simonecarella8169",
+  "tipo": "autore",
+  "criterio": "AB",
+  "canale": "teatro"
+ },
+ {
+  "label": "Paolo Branzaglia, teatro di ricerca in TV (L'altro teatro 1980, Cinque sensi del teatro, Scena contro scena, Gassman 1977)",
+  "kind": "yt-videos",
+  "ref": [
+   "QCxDJe5ng00",
+   "0KbZmDzVNf8",
+   "Q8jcK2zZifk",
+   "MRO6rihWJco",
+   "WrkPU3z-0Dk",
+   "ENoADtZJNTg",
+   "NQfGVJ0ZSHM",
+   "utxQdNy3s1k",
+   "qVfVIXFqqe0",
+   "BAN4HlLix8w"
+  ],
+  "tipo": "terzi",
+  "criterio": "A",
+  "canale": "teatro"
+ },
+ {
+  "label": "Castelporziano 1979, caricamenti di terzi (Ginsberg, Evtušenko, LeRoi Jones, Bellezza, il minestrone)",
+  "kind": "yt-videos",
+  "ref": [
+   "gp_OJKlYF9M",
+   "fppvl1r2hz8",
+   "BJVtDh44xCU",
+   "062CzjQ54cg"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "teatro"
+ },
+ {
+  "label": "Galeazzo Arcibalbo, Santarcangelo in VHS (festival del teatro in piazza 1983-84 e 2010, CCCP 1983, Mutoid 1996)",
+  "kind": "yt-channel",
+  "ref": "@arcibalbo",
+  "tipo": "archivista",
+  "criterio": "AB",
+  "canale": "teatro",
+  "must": "festival|teatro in piazza|cccp|mutoid|paese dei poeti|cultura in faccia|tanimodi"
+ },
+ {
+  "label": "Archivio storico audiovisivo del Centro Teatro Ateneo, canale di Ferruccio Marotti (Grotowski, Eduardo, Benigni, Remondi e Caporossi, Wilson, 1971-2023)",
+  "kind": "yt-channel",
+  "ref": "@ferrucciomarotti2559",
+  "tipo": "archivista",
+  "criterio": "A",
+  "canale": "teatro",
+  "must": "^(?!.*(st\\. ?(portoghese|in polacco|francese)|english|akropolis))"
+ },
+ {
+  "label": "CTAuniroma1, canale del Centro Teatro Ateneo (Compagnia della Fortezza «I Negri» 1997, La fedele Isabella, Carlo Infante)",
+  "kind": "yt-channel",
+  "ref": "@CTAuniroma1",
+  "tipo": "istituzione",
+  "criterio": "A",
+  "canale": "teatro",
+  "must": "^(?!.*(scabia|promo|biswas))"
+ },
+ {
+  "label": "VolterraTelevision, Banca Audiovisivi della Città di Volterra (Compagnia della Fortezza, Volterra Teatro, 1990-2010)",
+  "kind": "yt-channel",
+  "ref": "@VolterraTelevision",
+  "tipo": "collettivo",
+  "criterio": "AB",
+  "canale": "teatro",
+  "must": "^(?!.*(cene galeotte|capodanno|3d|tuscanytv|volterra television youtube|teatro romano a nof4)).*(fortezza|teatro|punzo|carcere|albertazzi)"
+ },
+ {
+  "label": "Teatro di ricerca, caricamenti di terzi (Solari-Vanzi, Vasilicò, Remondi e Caporossi 1978, Krapp di Cauteruccio 2004, INDEX P.O.W. 1989, Fortezza, Laboratorio Nove)",
+  "kind": "yt-videos",
+  "ref": [
+   "9LkW7nC8blY",
+   "_chBGrDD4D4",
+   "SnMH2N4c1IE",
+   "4af0QjQneqY",
+   "wkKYMAZN0v0",
+   "hYMomtpAzqk",
+   "pSlR2ZH8yII",
+   "svhkM0GPjFQ",
+   "H3ieASFmKOI",
+   "ZjgW2pvWiUc"
+  ],
+  "tipo": "terzi",
+  "criterio": "A",
+  "canale": "teatro"
+ },
+ {
+  "label": "Teatro Valle Occupato, canale Lavorat Spettacolo (assemblee, spettacoli, laboratori, 2011-2015)",
+  "kind": "yt-channel",
+  "ref": "@lavoratspettacolo",
+  "tipo": "collettivo",
+  "criterio": "AB",
+  "canale": "teatro"
+ }
+]

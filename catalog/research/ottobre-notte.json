@@ -1,0 +1,122 @@
+[
+ {
+  "label": "Mr. Pebo & Ontheair Studios (nastri di consolle dei locali afro e cosmic: Cosmic, Typhoon, Melody Mecca, Cotton Club, Spleen, 1980-2002)",
+  "kind": "yt-channel",
+  "ref": "@Mr.PEBO.ARTMIX",
+  "tipo": "archivista",
+  "criterio": "A",
+  "canale": "nuovo:notte",
+  "must": "^(?!.*(?:bob marley|la vie en rose|peace for paris|kissing the pink))"
+ },
+ {
+  "label": "Remember Techno (nastri di serate nei club e nei rave italiani: Insomnia, Florida 135, Le Cave, Movida, Imperiale, Ombrellaro, 1990-2017)",
+  "kind": "yt-channel",
+  "ref": "@TheRememberTechno",
+  "tipo": "archivista",
+  "criterio": "A",
+  "canale": "nuovo:notte",
+  "must": "^(?!.*(?:neutron 9000|kode iv|dynamic work|desired states|green nuns|mythe\\b)).*(?:\\bDJ\\b|\\(\\(|live|franchino|pareti)"
+ },
+ {
+  "label": "Cosmic di Lazise e Baia degli Angeli (riprese private, testimonianze, chiusura e demolizione, 1975-2010)",
+  "kind": "yt-videos",
+  "ref": [
+   "AnXLH3Enr2o",
+   "X2CevlTt1Sg",
+   "nkIzG5WIYQI",
+   "vJvg8Tzleak",
+   "BvWnBQurhdk",
+   "Vvgft2eEe48",
+   "3ZLN3CpKgkM",
+   "jrZnzqZIgj0",
+   "sdf8RXupTGA",
+   "Rfke87GCn4k",
+   "qGMtJZ_HK8U",
+   "hxTVypZm_pQ"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "nuovo:notte"
+ },
+ {
+  "label": "Afro: Typhoon e Melody Mecca (filmati di pista, raduni revival 2009-2010, il locale chiuso nel 2015, anni '80-2015)",
+  "kind": "yt-videos",
+  "ref": [
+   "N5mlZgDU61w",
+   "ypjz-gMooVc",
+   "vNze2FyeEfc",
+   "_XoKelaS7S4",
+   "keOXSRjHJqg",
+   "BWZ09ERvSJA",
+   "CLdwVgJ--UA",
+   "txRUN4nJ38o"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "nuovo:notte"
+ },
+ {
+  "label": "Cocoricò (VHS private: riprese in pista, interviste e serate, 1992-1997)",
+  "kind": "yt-videos",
+  "ref": [
+   "fhPbdKMF55s",
+   "fm1JC9uCu1Y",
+   "r3D4Sjf2Bqg",
+   "6bAx3gXw_oY",
+   "wFa3LlKMtkM",
+   "IbFChSpMZTA",
+   "-I5eO2Kj8Xc",
+   "2RK_YLvjOpM",
+   "6QaYm4QmzJs",
+   "3tBoOQylBck",
+   "q_EGlFAnBjI"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "nuovo:notte"
+ },
+ {
+  "label": "Riviera e discoteche anni '90 (Vae Victis, Echoes, Ethos Mama, Insomnia, Number One, TG2 Dossier «I figli della luna», 1990-2004)",
+  "kind": "yt-videos",
+  "ref": [
+   "GX26fd5aCeg",
+   "XLoWFN09FrY",
+   "_uyjfvpPMjo",
+   "e5AcilKivGg",
+   "qitcdSgG9Jw",
+   "FB6IqeqCOLY",
+   "LkxFZ0Q2Gvw",
+   "eLD3cjs0hqc",
+   "c0boYFco1jc",
+   "Kn74vb63aBY",
+   "GlS4LtlIs-Y",
+   "OnwLDh_9Dcs",
+   "auuPP5GtSQA",
+   "U8E7ksxyu7E",
+   "tr07XuE9uJY",
+   "dMsY3nveC6k",
+   "EOK7JvfRzj0"
+  ],
+  "tipo": "terzi",
+  "criterio": "AB",
+  "canale": "nuovo:notte"
+ },
+ {
+  "label": "Lory D dal vivo (riprese amatoriali a Roma, da Solid State 1992 a Brancaleone, Qube, Rephlex, Dissonanze e Saponeria, più Asylum di Jesolo, 1992-2007)",
+  "kind": "yt-videos",
+  "ref": [
+   "rclIpGKzAtw",
+   "YaGNQIlveCA",
+   "X91gqukBhFg",
+   "sIijdN3_neU",
+   "pMNNuwqEfgs",
+   "vtu0-j5DDDA",
+   "6wE8iXgdqpA",
+   "RcFgXQNkyyI",
+   "PNi9NQQjfKE"
+  ],
+  "tipo": "terzi",
+  "criterio": "B",
+  "canale": "nuovo:notte"
+ }
+]
